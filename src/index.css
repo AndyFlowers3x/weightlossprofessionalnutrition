@@ -1,0 +1,210 @@
+/* ── Google Fonts ──────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Tailwind v4 core ──────────────────────────────────────── */
+@import "tailwindcss";
+
+/* ── Tailwind v4 theme tokens (custom colors & fonts) ──────── */
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  /* Brand greens */
+  --color-brand-900: #1b5e20;
+  --color-brand-800: #2E7D32;
+  --color-brand-700: #388E3C;
+  --color-brand-600: #43A047;
+  --color-brand-500: #4CAF50;
+  --color-brand-400: #66BB6A;
+  --color-brand-300: #A5D6A7;
+  --color-brand-100: #dcedc8;
+  --color-brand-50: #f1f8e9;
+
+  /* Neutrals */
+  --color-neutral-900: #1a1a1a;
+  --color-neutral-800: #333333;
+  --color-neutral-600: #666666;
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-50: #FAFAFA;
+}
+
+/* ── Base reset ─────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #333333;
+  background: #ffffff;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Poppins", sans-serif;
+}
+
+/* ── Design tokens as CSS classes ───────────────────────────── */
+
+/* Gradients */
+.gradient-green {
+  background: linear-gradient(135deg, #ffffff 0%, #4CAF50 100%);
+}
+
+.gradient-green-subtle {
+  background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 100%);
+}
+
+.gradient-text-green {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1b5e20 0%, #2E7D32 45%, #388E3C 80%, #43A047 100%);
+}
+
+/* Glass */
+.glass-white {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.glass-white:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(165, 214, 167, 0.25);
+  box-shadow: 0 4px 24px rgba(46, 125, 50, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 14px 40px rgba(46, 125, 50, 0.16);
+  transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+  color: #fff !important;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.875rem 2rem;
+  border-radius: 0.875rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(46, 125, 50, 0.35);
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 8px 30px rgba(46, 125, 50, 0.55);
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: #fff !important;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.875rem 2rem;
+  border-radius: 0.875rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Section padding */
+.section-py {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Typography helpers */
+.text-white-force {
+  color: #ffffff !important;
+}
+
+.font-poppins {
+  font-family: "Poppins", sans-serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+/* Shadow variants */
+.shadow-green {
+  box-shadow: 0 6px 24px rgba(76, 175, 80, 0.45);
+}
+
+.shadow-card {
+  box-shadow: 0 4px 24px rgba(46, 125, 50, 0.08);
+}
+
+/* ── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f8e9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #2E7D32, #4CAF50);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2E7D32;
+}
+
+/* ── Swiper ─────────────────────────────────────────────────── */
+.swiper-pagination-bullet {
+  background: #A5D6A7 !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #2E7D32 !important;
+}
